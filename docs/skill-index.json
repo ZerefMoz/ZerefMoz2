@@ -1,0 +1,604 @@
+[
+  {
+    "name": "data-quality-audit",
+    "suite": "analytics-reporting",
+    "category": "01-data-quality-validation",
+    "path": ".claude/skills/analytics-reporting/01-data-quality-validation/data-quality-audit",
+    "description": "Comprehensive data quality assessment against business rules, schema constraints, and freshness expectations. Activate when validating data pipeline outputs before production use, auditing a dataset against defined business rules, or producing a quality scorecard for a data asset."
+  },
+  {
+    "name": "metric-reconciliation",
+    "suite": "analytics-reporting",
+    "category": "01-data-quality-validation",
+    "path": ".claude/skills/analytics-reporting/01-data-quality-validation/metric-reconciliation",
+    "description": "Cross-source metric validation and discrepancy investigation. Use when metrics from different sources don't match, investigating data quality issues between systems, or validating data migration accuracy."
+  },
+  {
+    "name": "programmatic-eda",
+    "suite": "analytics-reporting",
+    "category": "01-data-quality-validation",
+    "path": ".claude/skills/analytics-reporting/01-data-quality-validation/programmatic-eda",
+    "description": "Systematic exploratory data analysis. Activate when a dataset needs profiling \u2014 structure check, nulls, outliers, distributions, correlations \u2014 before deeper analysis begins."
+  },
+  {
+    "name": "query-validation",
+    "suite": "analytics-reporting",
+    "category": "01-data-quality-validation",
+    "path": ".claude/skills/analytics-reporting/01-data-quality-validation/query-validation",
+    "description": "SQL query review for correctness, performance, and best practices. Activate when a query needs review before production use, shows unexpected results, or runs too slowly."
+  },
+  {
+    "name": "schema-mapper",
+    "suite": "analytics-reporting",
+    "category": "01-data-quality-validation",
+    "path": ".claude/skills/analytics-reporting/01-data-quality-validation/schema-mapper",
+    "description": "Database schema understanding and relationship mapping. Use when exploring unfamiliar databases, documenting table relationships, identifying join paths, or generating ERD documentation for existing schemas."
+  },
+  {
+    "name": "analysis-assumptions-log",
+    "suite": "analytics-reporting",
+    "category": "02-documentation-knowledge",
+    "path": ".claude/skills/analytics-reporting/02-documentation-knowledge/analysis-assumptions-log",
+    "description": "Track and document analytical assumptions and decisions. Use when making analytical choices, documenting trade-offs, ensuring transparency, or creating audit trails for analytical work."
+  },
+  {
+    "name": "analysis-documentation",
+    "suite": "analytics-reporting",
+    "category": "02-documentation-knowledge",
+    "path": ".claude/skills/analytics-reporting/02-documentation-knowledge/analysis-documentation",
+    "description": "Structured, reproducible analysis documentation. Use when documenting analysis findings, creating analysis notebooks, ensuring reproducibility, or building analysis archives for future reference."
+  },
+  {
+    "name": "data-catalog-entry",
+    "suite": "analytics-reporting",
+    "category": "02-documentation-knowledge",
+    "path": ".claude/skills/analytics-reporting/02-documentation-knowledge/data-catalog-entry",
+    "description": "Create standardized metadata for data assets. Use when documenting new datasets, building data catalogs, improving data discoverability, or creating data dictionaries for teams."
+  },
+  {
+    "name": "metric-reconciliation",
+    "suite": "analytics-reporting",
+    "category": "02-documentation-knowledge",
+    "path": ".claude/skills/analytics-reporting/02-documentation-knowledge/metric-reconciliation",
+    "description": "Trace and resolve discrepancies when the same metric shows different values in two or more sources. Use before reporting, after pipeline changes, or when stakeholders question a number."
+  },
+  {
+    "name": "schema-mapper",
+    "suite": "analytics-reporting",
+    "category": "02-documentation-knowledge",
+    "path": ".claude/skills/analytics-reporting/02-documentation-knowledge/schema-mapper",
+    "description": "Document column-level mappings between source and target schemas. Use when integrating data from multiple systems, designing ETL transformations, or documenting how raw fields become analytical assets."
+  },
+  {
+    "name": "semantic-model-builder",
+    "suite": "analytics-reporting",
+    "category": "02-documentation-knowledge",
+    "path": ".claude/skills/analytics-reporting/02-documentation-knowledge/semantic-model-builder",
+    "description": "Build structured semantic layer documentation for metrics, dimensions, and entities. Activate when you need to define a business metric, document a data model, or create YAML definitions compatible with dbt Semantic Layer or similar frameworks."
+  },
+  {
+    "name": "sql-to-business-logic",
+    "suite": "analytics-reporting",
+    "category": "02-documentation-knowledge",
+    "path": ".claude/skills/analytics-reporting/02-documentation-knowledge/sql-to-business-logic",
+    "description": "Translate SQL queries into plain language business logic. Use when documenting queries, explaining analysis to non-technical stakeholders, code reviewing for correctness, or building a query catalog."
+  },
+  {
+    "name": "ab-test-analysis",
+    "suite": "analytics-reporting",
+    "category": "03-data-analysis-investigation",
+    "path": ".claude/skills/analytics-reporting/03-data-analysis-investigation/ab-test-analysis",
+    "description": "Rigorous A/B test statistical analysis. Use when analyzing experiment results, calculating statistical significance, checking for sample ratio mismatch, or validating test design before launch."
+  },
+  {
+    "name": "business-metrics-calculator",
+    "suite": "analytics-reporting",
+    "category": "03-data-analysis-investigation",
+    "path": ".claude/skills/analytics-reporting/03-data-analysis-investigation/business-metrics-calculator",
+    "description": "Standard business metric calculation with industry benchmarks. Use when calculating SaaS metrics (MRR, churn, LTV, CAC), e-commerce KPIs, or product analytics metrics with proper definitions."
+  },
+  {
+    "name": "cohort-analysis",
+    "suite": "analytics-reporting",
+    "category": "03-data-analysis-investigation",
+    "path": ".claude/skills/analytics-reporting/03-data-analysis-investigation/cohort-analysis",
+    "description": "Time-based cohort analysis with retention and behaviour tracking. Activate when you need to measure how groups of users/customers behave over time \u2014 retention rates, revenue by cohort, or feature adoption curves."
+  },
+  {
+    "name": "funnel-analysis",
+    "suite": "analytics-reporting",
+    "category": "03-data-analysis-investigation",
+    "path": ".claude/skills/analytics-reporting/03-data-analysis-investigation/funnel-analysis",
+    "description": "Conversion funnel analysis with drop-off investigation. Use when analyzing multi-step processes, identifying conversion bottlenecks, comparing segments through a funnel, or optimizing user journeys."
+  },
+  {
+    "name": "root-cause-investigation",
+    "suite": "analytics-reporting",
+    "category": "03-data-analysis-investigation",
+    "path": ".claude/skills/analytics-reporting/03-data-analysis-investigation/root-cause-investigation",
+    "description": "Systematic investigation of metric changes and anomalies. Use when a metric unexpectedly changes, investigating business metric drops, explaining performance variations, or drilling into aggregated metric drivers."
+  },
+  {
+    "name": "segmentation-analysis",
+    "suite": "analytics-reporting",
+    "category": "03-data-analysis-investigation",
+    "path": ".claude/skills/analytics-reporting/03-data-analysis-investigation/segmentation-analysis",
+    "description": "Customer/user segmentation with actionable insights. Use when identifying distinct customer groups, analyzing segment-specific behavior, profiling high-value segments, or testing segmentation hypotheses."
+  },
+  {
+    "name": "time-series-analysis",
+    "suite": "analytics-reporting",
+    "category": "03-data-analysis-investigation",
+    "path": ".claude/skills/analytics-reporting/03-data-analysis-investigation/time-series-analysis",
+    "description": "Temporal pattern detection and forecasting. Use when analyzing trends over time, detecting seasonality, identifying anomalies in time series, or building simple forecasting models for planning."
+  },
+  {
+    "name": "dashboard-specification",
+    "suite": "analytics-reporting",
+    "category": "04-data-storytelling-visualization",
+    "path": ".claude/skills/analytics-reporting/04-data-storytelling-visualization/dashboard-specification",
+    "description": "Design specifications for effective dashboards. Use when planning new dashboards, improving existing ones, or documenting dashboard requirements before development starts."
+  },
+  {
+    "name": "data-narrative-builder",
+    "suite": "analytics-reporting",
+    "category": "04-data-storytelling-visualization",
+    "path": ".claude/skills/analytics-reporting/04-data-storytelling-visualization/data-narrative-builder",
+    "description": "Build compelling data-driven narratives. Use when presenting analysis results, creating stakeholder reports, or transforming a set of findings into a story that drives a specific decision or action."
+  },
+  {
+    "name": "executive-summary-generator",
+    "suite": "analytics-reporting",
+    "category": "04-data-storytelling-visualization",
+    "path": ".claude/skills/analytics-reporting/04-data-storytelling-visualization/executive-summary-generator",
+    "description": "Create concise executive summaries from detailed analysis. Use when preparing board decks, executive briefings, or condensing complex analysis into decision-ready formats for senior audiences."
+  },
+  {
+    "name": "insight-synthesis",
+    "suite": "analytics-reporting",
+    "category": "04-data-storytelling-visualization",
+    "path": ".claude/skills/analytics-reporting/04-data-storytelling-visualization/insight-synthesis",
+    "description": "Transform data findings into compelling insights. Use when converting analysis results into actionable insights, connecting findings to business impact, or preparing insights for stakeholder communication."
+  },
+  {
+    "name": "visualization-builder",
+    "suite": "analytics-reporting",
+    "category": "04-data-storytelling-visualization",
+    "path": ".claude/skills/analytics-reporting/04-data-storytelling-visualization/visualization-builder",
+    "description": "Create effective, publication-ready data visualizations. Use when choosing chart types, designing presentation visuals, building dashboard charts, or applying visual design best practices to data output."
+  },
+  {
+    "name": "analysis-qa-checklist",
+    "suite": "analytics-reporting",
+    "category": "05-stakeholder-communication",
+    "path": ".claude/skills/analytics-reporting/05-stakeholder-communication/analysis-qa-checklist",
+    "description": "Pre-delivery quality assurance for analysis work. Use when reviewing analysis before sharing with stakeholders, checking for completeness, validating assumptions, or ensuring clarity of recommendations."
+  },
+  {
+    "name": "impact-quantification",
+    "suite": "analytics-reporting",
+    "category": "05-stakeholder-communication",
+    "path": ".claude/skills/analytics-reporting/05-stakeholder-communication/impact-quantification",
+    "description": "Estimate and communicate business impact of insights. Use when sizing opportunities discovered in analysis, calculating ROI of recommended actions, or prioritizing initiatives by potential impact."
+  },
+  {
+    "name": "methodology-explainer",
+    "suite": "analytics-reporting",
+    "category": "05-stakeholder-communication",
+    "path": ".claude/skills/analytics-reporting/05-stakeholder-communication/methodology-explainer",
+    "description": "Explain analysis methodology to diverse audiences. Use when documenting 'how we did this' sections, building trust through transparency, or teaching analytical approaches to stakeholders."
+  },
+  {
+    "name": "stakeholder-requirements-gathering",
+    "suite": "analytics-reporting",
+    "category": "05-stakeholder-communication",
+    "path": ".claude/skills/analytics-reporting/05-stakeholder-communication/stakeholder-requirements-gathering",
+    "description": "Structured requirements elicitation for analysis requests. Use when scoping new analysis projects, clarifying ambiguous business questions, or documenting analysis acceptance criteria with stakeholders."
+  },
+  {
+    "name": "technical-to-business-translator",
+    "suite": "analytics-reporting",
+    "category": "05-stakeholder-communication",
+    "path": ".claude/skills/analytics-reporting/05-stakeholder-communication/technical-to-business-translator",
+    "description": "Translate technical analysis into business language. Use when explaining statistical concepts to non-analysts, simplifying technical findings, or bridging communication between data teams and business stakeholders."
+  },
+  {
+    "name": "analysis-planning",
+    "suite": "analytics-reporting",
+    "category": "06-workflow-optimization",
+    "path": ".claude/skills/analytics-reporting/06-workflow-optimization/analysis-planning",
+    "description": "Structure analysis approach before starting work. Use when receiving new analysis requests, breaking down complex questions into steps, or planning iterative analysis workflows."
+  },
+  {
+    "name": "analysis-retrospective",
+    "suite": "analytics-reporting",
+    "category": "06-workflow-optimization",
+    "path": ".claude/skills/analytics-reporting/06-workflow-optimization/analysis-retrospective",
+    "description": "Post-analysis learning and process improvement. Use when completing major analysis projects, documenting lessons learned, or improving team analytical practices."
+  },
+  {
+    "name": "context-packager",
+    "suite": "analytics-reporting",
+    "category": "06-workflow-optimization",
+    "path": ".claude/skills/analytics-reporting/06-workflow-optimization/context-packager",
+    "description": "Efficiently package context for AI-assisted analysis. Use when preparing to work with Claude on analysis, organizing context documents, or structuring prompts for complex analytical tasks."
+  },
+  {
+    "name": "peer-review-template",
+    "suite": "analytics-reporting",
+    "category": "06-workflow-optimization",
+    "path": ".claude/skills/analytics-reporting/06-workflow-optimization/peer-review-template",
+    "description": "Structured peer review for analytical work. Use when reviewing teammates' analysis, providing constructive feedback, or establishing analysis quality standards."
+  },
+  {
+    "name": "analyze",
+    "suite": "data-engineering",
+    "category": "commands",
+    "path": ".claude/skills/data-engineering/commands/analyze",
+    "description": "Use when performing professional EDA and profiling on a data file. Usage: /analyze <file>"
+  },
+  {
+    "name": "explore",
+    "suite": "data-engineering",
+    "category": "commands",
+    "path": ".claude/skills/data-engineering/commands/explore",
+    "description": "Use when researching, testing, and mastering a new library, API, or database. Usage: /explore <topic>"
+  },
+  {
+    "name": "forecast",
+    "suite": "data-engineering",
+    "category": "commands",
+    "path": ".claude/skills/data-engineering/commands/forecast",
+    "description": "Use when performing zero-shot forecasting on a time-series column. Usage: /forecast <column> <file>"
+  },
+  {
+    "name": "model",
+    "suite": "data-engineering",
+    "category": "commands",
+    "path": ".claude/skills/data-engineering/commands/model",
+    "description": "Use when suggesting an ML baseline for a target variable in a file. Usage: /model <target> <file>"
+  },
+  {
+    "name": "plot",
+    "suite": "data-engineering",
+    "category": "commands",
+    "path": ".claude/skills/data-engineering/commands/plot",
+    "description": "Use when generating a specific plot for a dataset. Usage: /plot <type> <file>"
+  },
+  {
+    "name": "query",
+    "suite": "data-engineering",
+    "category": "commands",
+    "path": ".claude/skills/data-engineering/commands/query",
+    "description": "Use when writing or optimizing a SQL query. Usage: /query <task>"
+  },
+  {
+    "name": "executing-plans",
+    "suite": "data-engineering",
+    "category": "core-workflow",
+    "path": ".claude/skills/data-engineering/core-workflow/execution-and-testing/executing-plans",
+    "description": "Use when you have a written implementation plan to execute in a separate session with review checkpoints"
+  },
+  {
+    "name": "systematic-debugging",
+    "suite": "data-engineering",
+    "category": "core-workflow",
+    "path": ".claude/skills/data-engineering/core-workflow/execution-and-testing/systematic-debugging",
+    "description": "Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes"
+  },
+  {
+    "name": "test-driven-development",
+    "suite": "data-engineering",
+    "category": "core-workflow",
+    "path": ".claude/skills/data-engineering/core-workflow/execution-and-testing/test-driven-development",
+    "description": "Use when implementing any feature or bugfix, before writing implementation code"
+  },
+  {
+    "name": "verification-before-completion",
+    "suite": "data-engineering",
+    "category": "core-workflow",
+    "path": ".claude/skills/data-engineering/core-workflow/execution-and-testing/verification-before-completion",
+    "description": "Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands and confirming output before making any success claims; evidence before assertions always"
+  },
+  {
+    "name": "brainstorming",
+    "suite": "data-engineering",
+    "category": "core-workflow",
+    "path": ".claude/skills/data-engineering/core-workflow/planning/brainstorming",
+    "description": "Use when starting any creative work - creating features, building components, adding functionality, or modifying behavior. Ideal for exploring user intent, requirements and design before implementation."
+  },
+  {
+    "name": "writing-plans",
+    "suite": "data-engineering",
+    "category": "core-workflow",
+    "path": ".claude/skills/data-engineering/core-workflow/planning/writing-plans",
+    "description": "Use when you have a spec or requirements for a multi-step task, before touching code"
+  },
+  {
+    "name": "using-superpowers",
+    "suite": "data-engineering",
+    "category": "core-workflow",
+    "path": ".claude/skills/data-engineering/core-workflow/using-superpowers",
+    "description": "Use when starting any conversation - establishes how to find and use skills, requiring Skill tool invocation before ANY response including clarifying questions"
+  },
+  {
+    "name": "cupy-signal",
+    "suite": "data-engineering",
+    "category": "data-analysis",
+    "path": ".claude/skills/data-engineering/data-analysis/cupy-signal",
+    "description": "GPU-accelerated signal processing using cupyx.scipy.signal. Provides a high-performance, drop-in replacement for scipy.signal on NVIDIA (CUDA) and AMD (ROCm) GPUs."
+  },
+  {
+    "name": "data-analysis-pro",
+    "suite": "data-engineering",
+    "category": "data-analysis",
+    "path": ".claude/skills/data-engineering/data-analysis/data-analysis-core",
+    "description": "Use for ANY tabular data analysis, numerical computing, or large-scale data processing. Combines NumPy (arrays), Pandas (tabular), and Polars (high-performance/large-scale). CRITICAL: Run `get-available-resources` first to choose between Pandas (<100MB), Polars (100MB-1GB), or Polars-Lazy/Streaming (>1GB)."
+  },
+  {
+    "name": "exploratory-data-analysis",
+    "suite": "data-engineering",
+    "category": "data-analysis",
+    "path": ".claude/skills/data-engineering/data-analysis/exploratory-data-analysis",
+    "description": "Use when performing comprehensive exploratory analysis on scientific and business data. Ideal for deep structural analysis, data quality checks, profiling, and categorical hierarchies. CRITICAL: Run `get-available-resources` first for datasets > 500MB."
+  },
+  {
+    "name": "geopandas",
+    "suite": "data-engineering",
+    "category": "data-analysis",
+    "path": ".claude/skills/data-engineering/data-analysis/geopandas",
+    "description": "Use when analyzing geospatial vector data (Shapefiles, GeoJSON, GeoPackage). Ideal for spatial joins, coordinate transformations, and choropleth mapping. CRITICAL: For large datasets (>100k rows), use spatial indexing and Parquet format."
+  },
+  {
+    "name": "matlab",
+    "suite": "data-engineering",
+    "category": "data-analysis",
+    "path": ".claude/skills/data-engineering/data-analysis/matlab",
+    "description": "Use when providing matrix operations, data analysis, and scientific computing using MATLAB/Octave syntax. Ideal for writing scientific scripts or converting between MATLAB and Python. Do NOT use for general purpose application development (use standard Python)."
+  },
+  {
+    "name": "statistical-analysis",
+    "suite": "data-engineering",
+    "category": "data-analysis",
+    "path": ".claude/skills/data-engineering/data-analysis/statistical-analysis",
+    "description": "Use when performing statistical testing, trend analysis, and business metric investigation. Ideal for hypothesis testing (t-test, ANOVA), A/B test analysis, and answering complex data questions with rigorous methodology."
+  },
+  {
+    "name": "statsmodels",
+    "suite": "data-engineering",
+    "category": "data-analysis",
+    "path": ".claude/skills/data-engineering/data-analysis/statsmodels",
+    "description": "Use when implementing statistical models for rigorous inference, hypothesis testing, and diagnostics. Ideal for econometrics, time series (ARIMA), and detailed coefficient tables. CRITICAL: Always check model assumptions and diagnostics before interpreting results."
+  },
+  {
+    "name": "database-pro",
+    "suite": "data-engineering",
+    "category": "data-sources",
+    "path": ".claude/skills/data-engineering/data-sources/database-pro",
+    "description": "Use for ANY database interaction, SQL generation, or data source management. Expert guide for PostgreSQL (queries/schemas), SQLAlchemy (ORM), Elasticsearch (search/indexing), and S3 (object storage). CRITICAL: Use `query-optimization` principles for all production queries."
+  },
+  {
+    "name": "data-context-extractor",
+    "suite": "data-engineering",
+    "category": "infrastructure-tools",
+    "path": ".claude/skills/data-engineering/infrastructure-tools/data-context-extractor",
+    "description": "Use when extracting warehouse schemas and tribal knowledge to generate tailored data skills. Ideal for setting up a new data context or updating metric definitions. Do NOT use for general data exploration (use explore-data) or for writing SQL (use write-query)."
+  },
+  {
+    "name": "data-validation",
+    "suite": "data-engineering",
+    "category": "infrastructure-tools",
+    "path": ".claude/skills/data-engineering/infrastructure-tools/data-validation",
+    "description": "Use when enforcing data quality, schemas, and analytical methodology. Ideal for technical schema enforcement (Pandera/Pydantic) and QAing analyses for bias and accuracy."
+  },
+  {
+    "name": "get-available-resources",
+    "suite": "data-engineering",
+    "category": "infrastructure-tools",
+    "path": ".claude/skills/data-engineering/infrastructure-tools/get-available-resources",
+    "description": "Use when detecting and reporting available system resources like CPU, GPU, and memory. Ideal for informing computational strategy at the start of intensive tasks. Do NOT use for general system monitoring or for profiling specific code blocks."
+  },
+  {
+    "name": "git",
+    "suite": "data-engineering",
+    "category": "infrastructure-tools",
+    "path": ".claude/skills/data-engineering/infrastructure-tools/git",
+    "description": "Use when managing source code version control and collaborative workflows. Ideal for tracking changes, managing branches, or configuring CI/CD. Do NOT use for basic file operations (use windows-cli) or for large binary data storage (use s3)."
+  },
+  {
+    "name": "glab",
+    "suite": "data-engineering",
+    "category": "infrastructure-tools",
+    "path": ".claude/skills/data-engineering/infrastructure-tools/gitlab",
+    "description": "Use when managing GitLab issues, merge requests, CI/CD pipelines, repositories, and other GitLab operations from the command line using the GitLab CLI (glab). Ideal for interacting with GitLab resources and performing GitLab workflows."
+  },
+  {
+    "name": "jupyter",
+    "suite": "data-engineering",
+    "category": "infrastructure-tools",
+    "path": ".claude/skills/data-engineering/infrastructure-tools/jupyter",
+    "description": "Use when managing interactive development within Jupyter notebooks. Ideal for prototyping and visualization. CRITICAL: Follow \"Notebook Hygiene\" standards (modularity, variable cleanup, and linear flow)."
+  },
+  {
+    "name": "windows-cli",
+    "suite": "data-engineering",
+    "category": "infrastructure-tools",
+    "path": ".claude/skills/data-engineering/infrastructure-tools/windows-cli",
+    "description": "Executes file and system operations using Windows cmd and PowerShell. Use when listing files or managing directories on Windows. Do NOT use for file operations within Python (use pathlib) or for version control (use git)."
+  },
+  {
+    "name": "api-skill-creator",
+    "suite": "data-engineering",
+    "category": "learning-and-skill-building",
+    "path": ".claude/skills/data-engineering/learning-and-skill-building/api-skill-creator",
+    "description": "Use when the user wants to create a new skill to interact with an internal API, web service, or system using API documentation (URL, Wiki, Confluence, Swagger, etc.)"
+  },
+  {
+    "name": "database-skill-creator",
+    "suite": "data-engineering",
+    "category": "learning-and-skill-building",
+    "path": ".claude/skills/data-engineering/learning-and-skill-building/database-skill-creator",
+    "description": "Use when the user wants to create a new skill to interact with a specific database (PostgreSQL, BigQuery, Snowflake, etc.) by extracting schemas and documenting business logic."
+  },
+  {
+    "name": "tech-explorer",
+    "suite": "data-engineering",
+    "category": "learning-and-skill-building",
+    "path": ".claude/skills/data-engineering/learning-and-skill-building/tech-explorer",
+    "description": "Use when encountering an unfamiliar database, library, or API. Researches, tests, and masters the technology to create a comprehensive SKILL.md guide based on empirical findings."
+  },
+  {
+    "name": "writing-skills",
+    "suite": "data-engineering",
+    "category": "learning-and-skill-building",
+    "path": ".claude/skills/data-engineering/learning-and-skill-building/writing-skills",
+    "description": "Use when creating new skills, editing existing skills, or verifying skills work before deployment. Extends Gemini CLI's capabilities with specialized knowledge, workflows, or tool integrations."
+  },
+  {
+    "name": "ml-classical",
+    "suite": "data-engineering",
+    "category": "machine-learning",
+    "path": ".claude/skills/data-engineering/machine-learning/ml-classical",
+    "description": "Use for traditional machine learning tasks: classification, regression, clustering, and dimensionality reduction. Unified guide for Scikit-Learn, UMAP (visualization), and Anomaly Detection. CRITICAL: Run `get-available-resources` first for datasets > 10^6 rows."
+  },
+  {
+    "name": "ml-deep-learning",
+    "suite": "data-engineering",
+    "category": "machine-learning",
+    "path": ".claude/skills/data-engineering/machine-learning/ml-deep-learning",
+    "description": "Use for training and fine-tuning deep learning models, including LLMs, Vision, and Audio transformers. Unified guide for PyTorch Lightning (scalable training) and Transformers (Hugging Face). CRITICAL: Run `get-available-resources` first to detect GPUs and CUDA availability."
+  },
+  {
+    "name": "timesfm-forecasting",
+    "suite": "data-engineering",
+    "category": "machine-learning",
+    "path": ".claude/skills/data-engineering/machine-learning/timesfm-forecasting",
+    "description": "Use when performing zero-shot time series forecasting using Google's TimesFM foundation models. Supports univariate forecasting with highly accurate prediction intervals. CRITICAL: Run `get-available-resources` first; requires ~4GB VRAM or 8GB RAM."
+  },
+  {
+    "name": "log-parsing",
+    "suite": "data-engineering",
+    "category": "networking-security",
+    "path": ".claude/skills/data-engineering/networking-security/log-parsing",
+    "description": "Use when parsing structured and unstructured log files into DataFrames for analysis. Ideal for processing syslog, access logs, or application logs. Do NOT use for real-time monitoring (use elasticsearch) or for simple text search (use regex)."
+  },
+  {
+    "name": "networking-security-suite",
+    "suite": "data-engineering",
+    "category": "networking-security",
+    "path": ".claude/skills/data-engineering/networking-security/networking-security-suite",
+    "description": "Use when performing end-to-end network security analysis, moving from raw PCAPs to topology mapping, deep packet inspection, and log correlation."
+  },
+  {
+    "name": "networkx",
+    "suite": "data-engineering",
+    "category": "networking-security",
+    "path": ".claude/skills/data-engineering/networking-security/networkx",
+    "description": "Creates, analyzes, and visualizes complex networks and graphs. Use when computing graph algorithms or analyzing relationships between entities. Do NOT use for simple tabular relationships (use pandas) or for high-performance large-scale graphs (use graph-tool)."
+  },
+  {
+    "name": "scapy",
+    "suite": "data-engineering",
+    "category": "networking-security",
+    "path": ".claude/skills/data-engineering/networking-security/scapy",
+    "description": "Use when performing interactive packet manipulation, sniffing, and crafting using Scapy. Ideal for network discovery, protocol research, and low-level network security analysis. CRITICAL: Run `get-available-resources` for high-volume packet capture."
+  },
+  {
+    "name": "wireshark-extensions",
+    "suite": "data-engineering",
+    "category": "networking-security",
+    "path": ".claude/skills/data-engineering/networking-security/wireshark-extensions",
+    "description": "Use when developing custom Wireshark protocol dissectors using Lua. Ideal for reverse engineering custom protocols, network debugging, and packet analysis automation."
+  },
+  {
+    "name": "wireshark-pro",
+    "suite": "data-engineering",
+    "category": "networking-security",
+    "path": ".claude/skills/data-engineering/networking-security/wireshark-pro",
+    "description": "Use when analyzing network traffic, handling PCAP files larger than 1GB, extracting packet data programmatically, or needing to split/merge captures."
+  },
+  {
+    "name": "legacy-migration-suite",
+    "suite": "data-engineering",
+    "category": "python-dev",
+    "path": ".claude/skills/data-engineering/python-dev/legacy-migration-suite",
+    "description": "Use for migrating legacy codebases (C#, MATLAB, Python 2) to modern Python (3.9+). Unified guide for automated refactoring, type conversion, and logic verification. CRITICAL: Always use `python-core-pro` for the final modern code standards."
+  },
+  {
+    "name": "python-core-pro",
+    "suite": "data-engineering",
+    "category": "python-dev",
+    "path": ".claude/skills/data-engineering/python-dev/python-core-pro",
+    "description": "Use for writing ANY high-quality Python code. Consolidated expert guide for Best Practices (PEP-8), Type Safety (Pydantic), Testing (Pytest), CLI Scripts, and Performance (Parallelism). CRITICAL: Apply to all Python code generation and refactoring."
+  },
+  {
+    "name": "scientific-research-suite",
+    "suite": "data-engineering",
+    "category": "scientific-workflow",
+    "path": ".claude/skills/data-engineering/scientific-workflow/scientific-research-suite",
+    "description": "Use for the entire scientific lifecycle: brainstorming, research design, critical thinking, writing, and peer review. Unified guide for high-impact research, literature synthesis, and publication-quality manuscripts. CRITICAL: For deep research, use `research-lookup` first."
+  },
+  {
+    "name": "binary-data-parsing",
+    "suite": "data-engineering",
+    "category": "unstructured-data-processing",
+    "path": ".claude/skills/data-engineering/unstructured-data-processing/binary-data-parsing",
+    "description": "Use when parsing and manipulating raw binary data and custom file formats. Ideal for working with sensor outputs, legacy binary formats, or bit-level protocols. Do NOT use for standard columnar formats (use pandas) or for identifying unknown file types (use data-format-detection)."
+  },
+  {
+    "name": "bit-error-correction",
+    "suite": "data-engineering",
+    "category": "unstructured-data-processing",
+    "path": ".claude/skills/data-engineering/unstructured-data-processing/bit-error-correction",
+    "description": "Use when detecting and repairing corrupted data using error-correcting codes (ECC). Ideal for recovering data from noisy channels, damaged storage, or corrupted binary streams using Hamming, Reed-Solomon, and CRCs."
+  },
+  {
+    "name": "data-format-detection",
+    "suite": "data-engineering",
+    "category": "unstructured-data-processing",
+    "path": ".claude/skills/data-engineering/unstructured-data-processing/data-format-detection",
+    "description": "Identifies the format and encoding of unknown binary files or raw bytes. Use for deep forensic inspection of unlabelled data using magic bytes, ffprobe, and bitwise similarity."
+  },
+  {
+    "name": "dictionary-agent",
+    "suite": "data-engineering",
+    "category": "unstructured-data-processing",
+    "path": ".claude/skills/data-engineering/unstructured-data-processing/dictionary-agent",
+    "description": ""
+  },
+  {
+    "name": "document-processing-pro",
+    "suite": "data-engineering",
+    "category": "unstructured-data-processing",
+    "path": ".claude/skills/data-engineering/unstructured-data-processing/document-processing-pro",
+    "description": "Use for creating, reading, and manipulating Office documents (DOCX, XLSX, PPTX, MSG, PST, ONE) and PDFs. High-fidelity extraction, professional formatting, and automated report generation. CRITICAL: For large files or image-heavy docs, run `get-available-resources` first."
+  },
+  {
+    "name": "ffmpeg",
+    "suite": "data-engineering",
+    "category": "unstructured-data-processing",
+    "path": ".claude/skills/data-engineering/unstructured-data-processing/ffmpeg",
+    "description": "Use when processing and transforming audio, video, and image files using the FFmpeg CLI. Ideal for media conversion, compression, stream extraction, and complex filtering."
+  },
+  {
+    "name": "shapely",
+    "suite": "data-engineering",
+    "category": "unstructured-data-processing",
+    "path": ".claude/skills/data-engineering/unstructured-data-processing/shapely",
+    "description": "Use when performing planar geometric manipulation and spatial analysis. Ideal for buffering, intersections, area/length calculations, and spatial predicates (contains, within, intersects). CRITICAL: Ensure all geometries are valid before performing complex spatial operations."
+  },
+  {
+    "name": "web-scraping-pro",
+    "suite": "data-engineering",
+    "category": "unstructured-data-processing",
+    "path": ".claude/skills/data-engineering/unstructured-data-processing/web-scraping-pro",
+    "description": "Use when scraping data from websites with dynamic content (JS-heavy), interactive elements (Load More, Scroll), or requiring login/session management. High-fidelity extraction, stealth mode, and robust handling of varied HTML structures."
+  },
+  {
+    "name": "visualization-pro",
+    "suite": "data-engineering",
+    "category": "visualization",
+    "path": ".claude/skills/data-engineering/visualization/visualization-pro",
+    "description": "Use for creating ALL data visualizations, from static statistical plots to interactive web dashboards. Unified guide for Plotly (Primary Recommendation), Dash (Dashboards), and Seaborn (Static Stats). CRITICAL: Use Plotly for interactive web-based outputs."
+  }
+]
