@@ -1,0 +1,178 @@
+{
+  "version": "1.0.0",
+  "source": "CaseMark/skills",
+  "generated": "2026-06-03",
+  "domains": {
+    "legal": {
+      "agent": "agents/legal.md",
+      "skill_count": 883,
+      "practice_areas": ["litigation", "corporate", "transactional", "regulatory"],
+      "document_types": ["agreement", "pleading", "motion", "brief", "memo", "letter", "summary", "analysis", "checklist", "policy"],
+      "skill_modes": ["drafting", "summarization", "analysis", "research"],
+      "examples": [
+        "deposition-summary",
+        "asset-purchase-agreement",
+        "breach-notification",
+        "amicus-brief",
+        "motion-to-compel",
+        "settlement-agreement",
+        "merger-agreement",
+        "employment-contract-summary",
+        "patent-infringement-analysis",
+        "class-action-complaint"
+      ]
+    },
+    "medical": {
+      "agent": "agents/medical.md",
+      "skill_count": 400,
+      "subgroups": [
+        "emergency-medicine",
+        "cardiology",
+        "oncology",
+        "surgery",
+        "diagnostic-imaging",
+        "pathology",
+        "psychiatry",
+        "behavioral-health",
+        "medical-coding",
+        "clinical-documentation",
+        "pharmacology",
+        "public-health",
+        "epidemiology",
+        "research-methodology",
+        "nursing",
+        "dental",
+        "healthcare-compliance",
+        "care-coordination",
+        "rehabilitation",
+        "clinical-informatics"
+      ],
+      "examples": [
+        "interpreting-electrocardiograms",
+        "coding-medical-encounters",
+        "conducting-psychiatric-evaluations",
+        "documenting-emergency-encounters",
+        "analyzing-clinical-trial-data",
+        "assessing-drug-interactions",
+        "conducting-discharge-planning-nursing",
+        "designing-clinical-trials",
+        "auditing-hipaa-compliance",
+        "interpreting-genomic-profiling"
+      ]
+    },
+    "finance": {
+      "agent": "agents/finance.md",
+      "skill_count": 400,
+      "subgroups": [
+        "accounting",
+        "asset-management",
+        "commercial-banking",
+        "corporate-finance",
+        "economic-analysis",
+        "equity-research",
+        "financial-compliance",
+        "financial-planning-and-analysis",
+        "financial-technology",
+        "fixed-income",
+        "fund-operations",
+        "insurance",
+        "investment-banking",
+        "private-equity",
+        "quantitative-finance",
+        "real-estate-finance",
+        "risk-management",
+        "sustainable-finance",
+        "tax",
+        "wealth-management"
+      ],
+      "examples": [
+        "analyzing-financial-ratios",
+        "building-lbo-models",
+        "managing-tax-provision-preparation",
+        "conducting-stress-testing",
+        "drafting-investment-memos",
+        "managing-sox-compliance",
+        "building-rolling-forecasts",
+        "analyzing-credit-default-swaps",
+        "managing-estate-planning",
+        "scoring-esg-factors"
+      ]
+    },
+    "capital": {
+      "agent": "agents/capital.md",
+      "skill_count": 500,
+      "subgroups": [
+        "mergers-and-acquisitions",
+        "private-equity",
+        "venture-capital",
+        "credit-and-debt-capital-markets",
+        "structured-finance",
+        "activist-investing",
+        "ipo-and-public-markets",
+        "infrastructure-and-real-assets",
+        "esg-and-impact-investing",
+        "quantitative-and-systematic",
+        "fund-operations-and-compliance",
+        "capital-structure-and-financing",
+        "distressed-and-restructuring",
+        "secondaries",
+        "real-estate-capital-markets",
+        "energy-and-natural-resources",
+        "cross-border-investments",
+        "wealth-and-family-office",
+        "trading-and-execution",
+        "regulatory-and-compliance"
+      ],
+      "examples": [
+        "analyzing-credit-agreement-terms",
+        "building-lbo-models",
+        "structuring-clo-reinvestment-periods",
+        "modeling-waterfall-distribution-mechanics",
+        "analyzing-activist-campaign-strategies",
+        "drafting-limited-partnership-agreements",
+        "conducting-quality-of-earnings-analysis",
+        "structuring-co-investment-vehicles",
+        "analyzing-ipo-valuation-and-pricing",
+        "modeling-venture-cap-tables"
+      ]
+    },
+    "casedev": {
+      "agent": "agents/casedev.md",
+      "skill_count": 6,
+      "skills": [
+        {
+          "name": "setup",
+          "description": "Installs and configures the case.dev CLI for legal AI workflows"
+        },
+        {
+          "name": "vaults",
+          "description": "Manages encrypted document vaults with automatic OCR, chunking, and semantic search"
+        },
+        {
+          "name": "ocr",
+          "description": "Processes documents through case.dev OCR for text and table extraction"
+        },
+        {
+          "name": "transcription",
+          "description": "Transcribes audio and video files with speaker diarization"
+        },
+        {
+          "name": "search",
+          "description": "Unified search across web, legal databases, case law, patents, and vault contents"
+        },
+        {
+          "name": "redline",
+          "description": "AI-powered document comparison with structured change summaries and risk flags"
+        }
+      ]
+    }
+  },
+  "total_skills": 2189,
+  "conventions": {
+    "naming": "gerund-style, lowercase-hyphenated, max 64 chars",
+    "description": "third-person, max 1024 chars, includes trigger keywords",
+    "body": "max 500 lines, progressive disclosure",
+    "anti_hallucination": "[VERIFY] markers for unverified claims, [DATA NEEDED: source] for missing data",
+    "quality": "every skill ends with verification checklist"
+  }
+}
